@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T04:37:34.915099+00:00",
+  "last_updated": "2026-11-30T17:30:32.447879+00:00",
   "league": {
     "id": 1472020,
     "name": "Bull Ring 26/27",
@@ -134,10 +134,10 @@
       "id": 12,
       "name": "Gameweek 12",
       "deadline_time": "2026-11-27T18:30:00Z",
-      "finished": false,
+      "finished": true,
       "is_current": true,
       "period": 3,
-      "average_net": 9.4,
+      "average_net": 47.1,
       "played_count": 20
     },
     {
@@ -795,58 +795,10 @@
       ],
       "standings": [
         {
-          "entry_id": 1744802,
-          "player_name": "Liam Daly",
-          "entry_name": "LifeGivesYouLammens",
-          "net": 118,
-          "gws_played": 3,
-          "in_league": true
-        },
-        {
-          "entry_id": 6678491,
-          "player_name": "James Adamson",
-          "entry_name": "aint too xabi",
-          "net": 117,
-          "gws_played": 3,
-          "in_league": true
-        },
-        {
           "entry_id": 3839020,
           "player_name": "Jack Traynor",
           "entry_name": "Crystal Parish",
-          "net": 115,
-          "gws_played": 3,
-          "in_league": true
-        },
-        {
-          "entry_id": 3910497,
-          "player_name": "Jack Harbison",
-          "entry_name": "Hard4Haaland",
-          "net": 110,
-          "gws_played": 3,
-          "in_league": true
-        },
-        {
-          "entry_id": 3043159,
-          "player_name": "Kevin Byrne",
-          "entry_name": "Life gives u Lammens",
-          "net": 110,
-          "gws_played": 3,
-          "in_league": true
-        },
-        {
-          "entry_id": 7029474,
-          "player_name": "Cathal Ryan",
-          "entry_name": "Look me in Ndiaye",
-          "net": 108,
-          "gws_played": 3,
-          "in_league": true
-        },
-        {
-          "entry_id": 7702079,
-          "player_name": "Sean Lynch",
-          "entry_name": "YourWirtzNightmare",
-          "net": 108,
+          "net": 161,
           "gws_played": 3,
           "in_league": true
         },
@@ -854,23 +806,31 @@
           "entry_id": 855990,
           "player_name": "Paul Adamson",
           "entry_name": "Paulzo Delfouneso",
-          "net": 107,
+          "net": 160,
           "gws_played": 3,
           "in_league": true
         },
         {
-          "entry_id": 6396566,
-          "player_name": "Ted Regan",
-          "entry_name": "What's on the Mainoo",
-          "net": 106,
+          "entry_id": 1744802,
+          "player_name": "Liam Daly",
+          "entry_name": "LifeGivesYouLammens",
+          "net": 158,
           "gws_played": 3,
           "in_league": true
         },
         {
-          "entry_id": 1006440,
-          "player_name": "jack hosford",
-          "entry_name": "Gabriel Magalhõss",
-          "net": 106,
+          "entry_id": 7029474,
+          "player_name": "Cathal Ryan",
+          "entry_name": "Look me in Ndiaye",
+          "net": 153,
+          "gws_played": 3,
+          "in_league": true
+        },
+        {
+          "entry_id": 7702079,
+          "player_name": "Sean Lynch",
+          "entry_name": "YourWirtzNightmare",
+          "net": 150,
           "gws_played": 3,
           "in_league": true
         },
@@ -878,31 +838,7 @@
           "entry_id": 5089901,
           "player_name": "kevin mangan",
           "entry_name": "Mangos Giants",
-          "net": 106,
-          "gws_played": 3,
-          "in_league": true
-        },
-        {
-          "entry_id": 2717535,
-          "player_name": "Jack Polion",
-          "entry_name": "Yoro Wizard Harry",
-          "net": 105,
-          "gws_played": 3,
-          "in_league": true
-        },
-        {
-          "entry_id": 6872283,
-          "player_name": "andrew mcclean",
-          "entry_name": "McClean Sheet",
-          "net": 101,
-          "gws_played": 3,
-          "in_league": true
-        },
-        {
-          "entry_id": 688197,
-          "player_name": "Jack Farrell",
-          "entry_name": "Ballon D'orgu",
-          "net": 95,
+          "net": 148,
           "gws_played": 3,
           "in_league": true
         },
@@ -910,15 +846,55 @@
           "entry_id": 8234720,
           "player_name": "Emmet Ring",
           "entry_name": "Ringo's Dingos",
-          "net": 92,
+          "net": 147,
           "gws_played": 3,
           "in_league": true
         },
         {
-          "entry_id": 5557770,
-          "player_name": "Simon Bell",
-          "entry_name": "Simo's11",
-          "net": 87,
+          "entry_id": 1006440,
+          "player_name": "jack hosford",
+          "entry_name": "Gabriel Magalhõss",
+          "net": 146,
+          "gws_played": 3,
+          "in_league": true
+        },
+        {
+          "entry_id": 6678491,
+          "player_name": "James Adamson",
+          "entry_name": "aint too xabi",
+          "net": 145,
+          "gws_played": 3,
+          "in_league": true
+        },
+        {
+          "entry_id": 3043159,
+          "player_name": "Kevin Byrne",
+          "entry_name": "Life gives u Lammens",
+          "net": 145,
+          "gws_played": 3,
+          "in_league": true
+        },
+        {
+          "entry_id": 2717535,
+          "player_name": "Jack Polion",
+          "entry_name": "Yoro Wizard Harry",
+          "net": 142,
+          "gws_played": 3,
+          "in_league": true
+        },
+        {
+          "entry_id": 3910497,
+          "player_name": "Jack Harbison",
+          "entry_name": "Hard4Haaland",
+          "net": 140,
+          "gws_played": 3,
+          "in_league": true
+        },
+        {
+          "entry_id": 6396566,
+          "player_name": "Ted Regan",
+          "entry_name": "What's on the Mainoo",
+          "net": 132,
           "gws_played": 3,
           "in_league": true
         },
@@ -926,7 +902,31 @@
           "entry_id": 7454103,
           "player_name": "Stephen Traynor",
           "entry_name": "uh ah get out",
-          "net": 86,
+          "net": 126,
+          "gws_played": 3,
+          "in_league": true
+        },
+        {
+          "entry_id": 5557770,
+          "player_name": "Simon Bell",
+          "entry_name": "Simo's11",
+          "net": 125,
+          "gws_played": 3,
+          "in_league": true
+        },
+        {
+          "entry_id": 688197,
+          "player_name": "Jack Farrell",
+          "entry_name": "Ballon D'orgu",
+          "net": 124,
+          "gws_played": 3,
+          "in_league": true
+        },
+        {
+          "entry_id": 6872283,
+          "player_name": "andrew mcclean",
+          "entry_name": "McClean Sheet",
+          "net": 121,
           "gws_played": 3,
           "in_league": true
         },
@@ -934,15 +934,7 @@
           "entry_id": 678888,
           "player_name": "Conor Finnerty",
           "entry_name": "thefinnertakesitall",
-          "net": 79,
-          "gws_played": 3,
-          "in_league": true
-        },
-        {
-          "entry_id": 6232820,
-          "player_name": "Oliver McConkey",
-          "entry_name": "Saka Spudz n Rice",
-          "net": 78,
+          "net": 116,
           "gws_played": 3,
           "in_league": true
         },
@@ -950,27 +942,35 @@
           "entry_id": 8053938,
           "player_name": "Conor Fahy",
           "entry_name": "WHOOP WHOOP",
-          "net": 68,
+          "net": 114,
+          "gws_played": 3,
+          "in_league": true
+        },
+        {
+          "entry_id": 6232820,
+          "player_name": "Oliver McConkey",
+          "entry_name": "Saka Spudz n Rice",
+          "net": 102,
           "gws_played": 3,
           "in_league": true
         }
       ],
       "first": {
         "entry_ids": [
-          1744802
+          3839020
         ],
         "amount_each": 50.0,
         "resolved_by": "net_points"
       },
       "second": {
         "entry_ids": [
-          6678491
+          855990
         ],
         "amount_each": 25.0,
         "resolved_by": "net_points"
       },
-      "complete": false,
-      "remaining_gws": 1,
+      "complete": true,
+      "remaining_gws": 0,
       "prize_1st": 50.0,
       "prize_2nd": 25.0,
       "is_current": true
@@ -2059,7 +2059,7 @@
       "entry_name": "LifeGivesYouLammens",
       "in_league": true,
       "first_seen_gw": 1,
-      "total_net": 722,
+      "total_net": 762,
       "hits_total": 0,
       "gws_played": 12,
       "by_gw": {
@@ -2163,13 +2163,13 @@
           "provisional": false
         },
         "12": {
-          "net": 19,
-          "points": 19,
+          "net": 59,
+          "points": 59,
           "hit": 0,
           "transfers": 2,
-          "bench": 2,
+          "bench": 9,
           "chip": null,
-          "provisional": true
+          "provisional": false
         }
       }
     },
@@ -2179,7 +2179,7 @@
       "entry_name": "Crystal Parish",
       "in_league": true,
       "first_seen_gw": 1,
-      "total_net": 695,
+      "total_net": 741,
       "hits_total": 0,
       "gws_played": 12,
       "by_gw": {
@@ -2283,373 +2283,13 @@
           "provisional": false
         },
         "12": {
-          "net": 4,
-          "points": 4,
+          "net": 50,
+          "points": 50,
           "hit": 0,
           "transfers": 0,
-          "bench": 4,
-          "chip": null,
-          "provisional": true
-        }
-      }
-    },
-    {
-      "entry_id": 3043159,
-      "player_name": "Kevin Byrne",
-      "entry_name": "Life gives u Lammens",
-      "in_league": true,
-      "first_seen_gw": 1,
-      "total_net": 687,
-      "hits_total": 0,
-      "gws_played": 12,
-      "by_gw": {
-        "1": {
-          "net": 40,
-          "points": 40,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 8,
+          "bench": 7,
           "chip": null,
           "provisional": false
-        },
-        "2": {
-          "net": 114,
-          "points": 114,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 0,
-          "chip": null,
-          "provisional": false
-        },
-        "3": {
-          "net": 64,
-          "points": 64,
-          "hit": 0,
-          "transfers": 2,
-          "bench": 6,
-          "chip": "3xc",
-          "provisional": false
-        },
-        "4": {
-          "net": 68,
-          "points": 68,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 25,
-          "chip": "freehit",
-          "provisional": false
-        },
-        "5": {
-          "net": 43,
-          "points": 43,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 6,
-          "chip": null,
-          "provisional": false
-        },
-        "6": {
-          "net": 75,
-          "points": 75,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 2,
-          "chip": "wildcard",
-          "provisional": false
-        },
-        "7": {
-          "net": 67,
-          "points": 67,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 13,
-          "chip": null,
-          "provisional": false
-        },
-        "8": {
-          "net": 46,
-          "points": 46,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 10,
-          "chip": null,
-          "provisional": false
-        },
-        "9": {
-          "net": 60,
-          "points": 60,
-          "hit": 0,
-          "transfers": 2,
-          "bench": 12,
-          "chip": null,
-          "provisional": false
-        },
-        "10": {
-          "net": 61,
-          "points": 61,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 10,
-          "chip": null,
-          "provisional": false
-        },
-        "11": {
-          "net": 34,
-          "points": 34,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 14,
-          "chip": null,
-          "provisional": false
-        },
-        "12": {
-          "net": 15,
-          "points": 15,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 6,
-          "chip": null,
-          "provisional": true
-        }
-      }
-    },
-    {
-      "entry_id": 5089901,
-      "player_name": "kevin mangan",
-      "entry_name": "Mangos Giants",
-      "in_league": true,
-      "first_seen_gw": 1,
-      "total_net": 682,
-      "hits_total": 0,
-      "gws_played": 12,
-      "by_gw": {
-        "1": {
-          "net": 55,
-          "points": 55,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 6,
-          "chip": null,
-          "provisional": false
-        },
-        "2": {
-          "net": 85,
-          "points": 85,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 20,
-          "chip": null,
-          "provisional": false
-        },
-        "3": {
-          "net": 49,
-          "points": 49,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 12,
-          "chip": null,
-          "provisional": false
-        },
-        "4": {
-          "net": 93,
-          "points": 93,
-          "hit": 0,
-          "transfers": 2,
-          "bench": 8,
-          "chip": null,
-          "provisional": false
-        },
-        "5": {
-          "net": 64,
-          "points": 64,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 3,
-          "chip": null,
-          "provisional": false
-        },
-        "6": {
-          "net": 69,
-          "points": 69,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 6,
-          "chip": null,
-          "provisional": false
-        },
-        "7": {
-          "net": 73,
-          "points": 73,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 2,
-          "chip": "wildcard",
-          "provisional": false
-        },
-        "8": {
-          "net": 32,
-          "points": 32,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 4,
-          "chip": null,
-          "provisional": false
-        },
-        "9": {
-          "net": 56,
-          "points": 56,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 6,
-          "chip": null,
-          "provisional": false
-        },
-        "10": {
-          "net": 58,
-          "points": 58,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 10,
-          "chip": null,
-          "provisional": false
-        },
-        "11": {
-          "net": 44,
-          "points": 44,
-          "hit": 0,
-          "transfers": 4,
-          "bench": 5,
-          "chip": null,
-          "provisional": false
-        },
-        "12": {
-          "net": 4,
-          "points": 4,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 1,
-          "chip": null,
-          "provisional": true
-        }
-      }
-    },
-    {
-      "entry_id": 2717535,
-      "player_name": "Jack Polion",
-      "entry_name": "Yoro Wizard Harry",
-      "in_league": true,
-      "first_seen_gw": 1,
-      "total_net": 681,
-      "hits_total": 12,
-      "gws_played": 12,
-      "by_gw": {
-        "1": {
-          "net": 47,
-          "points": 47,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 10,
-          "chip": null,
-          "provisional": false
-        },
-        "2": {
-          "net": 132,
-          "points": 132,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 0,
-          "chip": "bboost",
-          "provisional": false
-        },
-        "3": {
-          "net": 58,
-          "points": 58,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 10,
-          "chip": "3xc",
-          "provisional": false
-        },
-        "4": {
-          "net": 73,
-          "points": 73,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 10,
-          "chip": "wildcard",
-          "provisional": false
-        },
-        "5": {
-          "net": 40,
-          "points": 40,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 1,
-          "chip": null,
-          "provisional": false
-        },
-        "6": {
-          "net": 61,
-          "points": 61,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 4,
-          "chip": null,
-          "provisional": false
-        },
-        "7": {
-          "net": 54,
-          "points": 58,
-          "hit": 4,
-          "transfers": 3,
-          "bench": 2,
-          "chip": null,
-          "provisional": false
-        },
-        "8": {
-          "net": 51,
-          "points": 51,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 0,
-          "chip": null,
-          "provisional": false
-        },
-        "9": {
-          "net": 60,
-          "points": 60,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 4,
-          "chip": null,
-          "provisional": false
-        },
-        "10": {
-          "net": 61,
-          "points": 65,
-          "hit": 4,
-          "transfers": 2,
-          "bench": 4,
-          "chip": null,
-          "provisional": false
-        },
-        "11": {
-          "net": 32,
-          "points": 32,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 3,
-          "chip": null,
-          "provisional": false
-        },
-        "12": {
-          "net": 12,
-          "points": 16,
-          "hit": 4,
-          "transfers": 3,
-          "bench": 15,
-          "chip": null,
-          "provisional": true
         }
       }
     },
@@ -2659,7 +2299,7 @@
       "entry_name": "Ringo's Dingos",
       "in_league": true,
       "first_seen_gw": 1,
-      "total_net": 677,
+      "total_net": 732,
       "hits_total": 0,
       "gws_played": 12,
       "by_gw": {
@@ -2763,167 +2403,167 @@
           "provisional": false
         },
         "12": {
-          "net": 4,
-          "points": 4,
+          "net": 59,
+          "points": 59,
           "hit": 0,
           "transfers": 1,
-          "bench": 1,
+          "bench": 3,
           "chip": null,
-          "provisional": true
+          "provisional": false
         }
       }
     },
     {
-      "entry_id": 6678491,
-      "player_name": "James Adamson",
-      "entry_name": "aint too xabi",
+      "entry_id": 5089901,
+      "player_name": "kevin mangan",
+      "entry_name": "Mangos Giants",
       "in_league": true,
       "first_seen_gw": 1,
-      "total_net": 667,
+      "total_net": 724,
       "hits_total": 0,
       "gws_played": 12,
       "by_gw": {
         "1": {
-          "net": 60,
-          "points": 60,
+          "net": 55,
+          "points": 55,
           "hit": 0,
           "transfers": 0,
-          "bench": 3,
+          "bench": 6,
           "chip": null,
           "provisional": false
         },
         "2": {
-          "net": 84,
-          "points": 84,
+          "net": 85,
+          "points": 85,
           "hit": 0,
           "transfers": 1,
-          "bench": 4,
+          "bench": 20,
           "chip": null,
           "provisional": false
         },
         "3": {
-          "net": 41,
-          "points": 41,
+          "net": 49,
+          "points": 49,
           "hit": 0,
           "transfers": 0,
-          "bench": 4,
+          "bench": 12,
           "chip": null,
           "provisional": false
         },
         "4": {
-          "net": 71,
-          "points": 71,
+          "net": 93,
+          "points": 93,
           "hit": 0,
-          "transfers": 1,
-          "bench": 2,
+          "transfers": 2,
+          "bench": 8,
           "chip": null,
           "provisional": false
         },
         "5": {
-          "net": 30,
-          "points": 30,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 0,
-          "chip": null,
-          "provisional": false
-        },
-        "6": {
-          "net": 68,
-          "points": 68,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 0,
-          "chip": null,
-          "provisional": false
-        },
-        "7": {
-          "net": 75,
-          "points": 75,
-          "hit": 0,
-          "transfers": 4,
-          "bench": 2,
-          "chip": "3xc",
-          "provisional": false
-        },
-        "8": {
-          "net": 62,
-          "points": 62,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 0,
-          "chip": null,
-          "provisional": false
-        },
-        "9": {
-          "net": 59,
-          "points": 59,
-          "hit": 0,
-          "transfers": 2,
-          "bench": 7,
-          "chip": null,
-          "provisional": false
-        },
-        "10": {
-          "net": 68,
-          "points": 68,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 2,
-          "chip": null,
-          "provisional": false
-        },
-        "11": {
-          "net": 33,
-          "points": 33,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 1,
-          "chip": null,
-          "provisional": false
-        },
-        "12": {
-          "net": 16,
-          "points": 16,
-          "hit": 0,
-          "transfers": 2,
-          "bench": 2,
-          "chip": null,
-          "provisional": true
-        }
-      }
-    },
-    {
-      "entry_id": 1006440,
-      "player_name": "jack hosford",
-      "entry_name": "Gabriel Magalhõss",
-      "in_league": true,
-      "first_seen_gw": 1,
-      "total_net": 653,
-      "hits_total": 0,
-      "gws_played": 12,
-      "by_gw": {
-        "1": {
-          "net": 65,
-          "points": 65,
+          "net": 64,
+          "points": 64,
           "hit": 0,
           "transfers": 0,
           "bench": 3,
           "chip": null,
           "provisional": false
         },
-        "2": {
-          "net": 79,
-          "points": 79,
+        "6": {
+          "net": 69,
+          "points": 69,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 6,
+          "chip": null,
+          "provisional": false
+        },
+        "7": {
+          "net": 73,
+          "points": 73,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 2,
+          "chip": "wildcard",
+          "provisional": false
+        },
+        "8": {
+          "net": 32,
+          "points": 32,
           "hit": 0,
           "transfers": 0,
           "bench": 4,
           "chip": null,
           "provisional": false
         },
+        "9": {
+          "net": 56,
+          "points": 56,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 6,
+          "chip": null,
+          "provisional": false
+        },
+        "10": {
+          "net": 58,
+          "points": 58,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 10,
+          "chip": null,
+          "provisional": false
+        },
+        "11": {
+          "net": 44,
+          "points": 44,
+          "hit": 0,
+          "transfers": 4,
+          "bench": 5,
+          "chip": null,
+          "provisional": false
+        },
+        "12": {
+          "net": 46,
+          "points": 46,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 14,
+          "chip": null,
+          "provisional": false
+        }
+      }
+    },
+    {
+      "entry_id": 3043159,
+      "player_name": "Kevin Byrne",
+      "entry_name": "Life gives u Lammens",
+      "in_league": true,
+      "first_seen_gw": 1,
+      "total_net": 722,
+      "hits_total": 0,
+      "gws_played": 12,
+      "by_gw": {
+        "1": {
+          "net": 40,
+          "points": 40,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 8,
+          "chip": null,
+          "provisional": false
+        },
+        "2": {
+          "net": 114,
+          "points": 114,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": false
+        },
         "3": {
-          "net": 43,
-          "points": 43,
+          "net": 64,
+          "points": 64,
           "hit": 0,
           "transfers": 2,
           "bench": 6,
@@ -2931,71 +2571,71 @@
           "provisional": false
         },
         "4": {
-          "net": 98,
-          "points": 98,
+          "net": 68,
+          "points": 68,
           "hit": 0,
-          "transfers": 1,
-          "bench": 1,
-          "chip": null,
+          "transfers": 0,
+          "bench": 25,
+          "chip": "freehit",
           "provisional": false
         },
         "5": {
-          "net": 41,
-          "points": 41,
+          "net": 43,
+          "points": 43,
           "hit": 0,
-          "transfers": 0,
-          "bench": 26,
-          "chip": "wildcard",
-          "provisional": false
-        },
-        "6": {
-          "net": 38,
-          "points": 38,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 23,
+          "transfers": 1,
+          "bench": 6,
           "chip": null,
           "provisional": false
         },
-        "7": {
-          "net": 71,
-          "points": 71,
+        "6": {
+          "net": 75,
+          "points": 75,
           "hit": 0,
           "transfers": 0,
-          "bench": 14,
+          "bench": 2,
+          "chip": "wildcard",
+          "provisional": false
+        },
+        "7": {
+          "net": 67,
+          "points": 67,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 13,
           "chip": null,
           "provisional": false
         },
         "8": {
-          "net": 66,
-          "points": 66,
+          "net": 46,
+          "points": 46,
           "hit": 0,
-          "transfers": 0,
-          "bench": 3,
+          "transfers": 1,
+          "bench": 10,
           "chip": null,
           "provisional": false
         },
         "9": {
-          "net": 46,
-          "points": 46,
+          "net": 60,
+          "points": 60,
           "hit": 0,
-          "transfers": 0,
-          "bench": 3,
+          "transfers": 2,
+          "bench": 12,
           "chip": null,
           "provisional": false
         },
         "10": {
-          "net": 45,
-          "points": 45,
+          "net": 61,
+          "points": 61,
           "hit": 0,
-          "transfers": 0,
-          "bench": 16,
+          "transfers": 1,
+          "bench": 10,
           "chip": null,
           "provisional": false
         },
         "11": {
-          "net": 41,
-          "points": 41,
+          "net": 34,
+          "points": 34,
           "hit": 0,
           "transfers": 0,
           "bench": 14,
@@ -3003,13 +2643,133 @@
           "provisional": false
         },
         "12": {
-          "net": 20,
-          "points": 20,
+          "net": 50,
+          "points": 50,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 21,
+          "chip": null,
+          "provisional": false
+        }
+      }
+    },
+    {
+      "entry_id": 2717535,
+      "player_name": "Jack Polion",
+      "entry_name": "Yoro Wizard Harry",
+      "in_league": true,
+      "first_seen_gw": 1,
+      "total_net": 718,
+      "hits_total": 12,
+      "gws_played": 12,
+      "by_gw": {
+        "1": {
+          "net": 47,
+          "points": 47,
           "hit": 0,
           "transfers": 0,
+          "bench": 10,
+          "chip": null,
+          "provisional": false
+        },
+        "2": {
+          "net": 132,
+          "points": 132,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 0,
+          "chip": "bboost",
+          "provisional": false
+        },
+        "3": {
+          "net": 58,
+          "points": 58,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 10,
+          "chip": "3xc",
+          "provisional": false
+        },
+        "4": {
+          "net": 73,
+          "points": 73,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 10,
+          "chip": "wildcard",
+          "provisional": false
+        },
+        "5": {
+          "net": 40,
+          "points": 40,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 1,
+          "chip": null,
+          "provisional": false
+        },
+        "6": {
+          "net": 61,
+          "points": 61,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 4,
+          "chip": null,
+          "provisional": false
+        },
+        "7": {
+          "net": 54,
+          "points": 58,
+          "hit": 4,
+          "transfers": 3,
+          "bench": 2,
+          "chip": null,
+          "provisional": false
+        },
+        "8": {
+          "net": 51,
+          "points": 51,
+          "hit": 0,
+          "transfers": 1,
           "bench": 0,
           "chip": null,
-          "provisional": true
+          "provisional": false
+        },
+        "9": {
+          "net": 60,
+          "points": 60,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 4,
+          "chip": null,
+          "provisional": false
+        },
+        "10": {
+          "net": 61,
+          "points": 65,
+          "hit": 4,
+          "transfers": 2,
+          "bench": 4,
+          "chip": null,
+          "provisional": false
+        },
+        "11": {
+          "net": 32,
+          "points": 32,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 3,
+          "chip": null,
+          "provisional": false
+        },
+        "12": {
+          "net": 49,
+          "points": 53,
+          "hit": 4,
+          "transfers": 3,
+          "bench": 9,
+          "chip": null,
+          "provisional": false
         }
       }
     },
@@ -3019,7 +2779,7 @@
       "entry_name": "Paulzo Delfouneso",
       "in_league": true,
       "first_seen_gw": 1,
-      "total_net": 651,
+      "total_net": 704,
       "hits_total": 0,
       "gws_played": 12,
       "by_gw": {
@@ -3123,13 +2883,253 @@
           "provisional": false
         },
         "12": {
-          "net": 8,
-          "points": 8,
+          "net": 61,
+          "points": 61,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 17,
+          "chip": null,
+          "provisional": false
+        }
+      }
+    },
+    {
+      "entry_id": 6678491,
+      "player_name": "James Adamson",
+      "entry_name": "aint too xabi",
+      "in_league": true,
+      "first_seen_gw": 1,
+      "total_net": 695,
+      "hits_total": 0,
+      "gws_played": 12,
+      "by_gw": {
+        "1": {
+          "net": 60,
+          "points": 60,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 3,
+          "chip": null,
+          "provisional": false
+        },
+        "2": {
+          "net": 84,
+          "points": 84,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 4,
+          "chip": null,
+          "provisional": false
+        },
+        "3": {
+          "net": 41,
+          "points": 41,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 4,
+          "chip": null,
+          "provisional": false
+        },
+        "4": {
+          "net": 71,
+          "points": 71,
           "hit": 0,
           "transfers": 1,
           "bench": 2,
           "chip": null,
-          "provisional": true
+          "provisional": false
+        },
+        "5": {
+          "net": 30,
+          "points": 30,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": false
+        },
+        "6": {
+          "net": 68,
+          "points": 68,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": false
+        },
+        "7": {
+          "net": 75,
+          "points": 75,
+          "hit": 0,
+          "transfers": 4,
+          "bench": 2,
+          "chip": "3xc",
+          "provisional": false
+        },
+        "8": {
+          "net": 62,
+          "points": 62,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": false
+        },
+        "9": {
+          "net": 59,
+          "points": 59,
+          "hit": 0,
+          "transfers": 2,
+          "bench": 7,
+          "chip": null,
+          "provisional": false
+        },
+        "10": {
+          "net": 68,
+          "points": 68,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 2,
+          "chip": null,
+          "provisional": false
+        },
+        "11": {
+          "net": 33,
+          "points": 33,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 1,
+          "chip": null,
+          "provisional": false
+        },
+        "12": {
+          "net": 44,
+          "points": 44,
+          "hit": 0,
+          "transfers": 2,
+          "bench": 2,
+          "chip": null,
+          "provisional": false
+        }
+      }
+    },
+    {
+      "entry_id": 1006440,
+      "player_name": "jack hosford",
+      "entry_name": "Gabriel Magalhõss",
+      "in_league": true,
+      "first_seen_gw": 1,
+      "total_net": 693,
+      "hits_total": 0,
+      "gws_played": 12,
+      "by_gw": {
+        "1": {
+          "net": 65,
+          "points": 65,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 3,
+          "chip": null,
+          "provisional": false
+        },
+        "2": {
+          "net": 79,
+          "points": 79,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 4,
+          "chip": null,
+          "provisional": false
+        },
+        "3": {
+          "net": 43,
+          "points": 43,
+          "hit": 0,
+          "transfers": 2,
+          "bench": 6,
+          "chip": "3xc",
+          "provisional": false
+        },
+        "4": {
+          "net": 98,
+          "points": 98,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 1,
+          "chip": null,
+          "provisional": false
+        },
+        "5": {
+          "net": 41,
+          "points": 41,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 26,
+          "chip": "wildcard",
+          "provisional": false
+        },
+        "6": {
+          "net": 38,
+          "points": 38,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 23,
+          "chip": null,
+          "provisional": false
+        },
+        "7": {
+          "net": 71,
+          "points": 71,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 14,
+          "chip": null,
+          "provisional": false
+        },
+        "8": {
+          "net": 66,
+          "points": 66,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 3,
+          "chip": null,
+          "provisional": false
+        },
+        "9": {
+          "net": 46,
+          "points": 46,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 3,
+          "chip": null,
+          "provisional": false
+        },
+        "10": {
+          "net": 45,
+          "points": 45,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 16,
+          "chip": null,
+          "provisional": false
+        },
+        "11": {
+          "net": 41,
+          "points": 41,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 14,
+          "chip": null,
+          "provisional": false
+        },
+        "12": {
+          "net": 60,
+          "points": 60,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 3,
+          "chip": null,
+          "provisional": false
         }
       }
     },
@@ -3139,7 +3139,7 @@
       "entry_name": "Ballon D'orgu",
       "in_league": true,
       "first_seen_gw": 1,
-      "total_net": 645,
+      "total_net": 674,
       "hits_total": 0,
       "gws_played": 12,
       "by_gw": {
@@ -3243,13 +3243,13 @@
           "provisional": false
         },
         "12": {
-          "net": 20,
-          "points": 20,
+          "net": 49,
+          "points": 49,
           "hit": 0,
           "transfers": 2,
-          "bench": 9,
+          "bench": 18,
           "chip": null,
-          "provisional": true
+          "provisional": false
         }
       }
     },
@@ -3259,7 +3259,7 @@
       "entry_name": "What's on the Mainoo",
       "in_league": true,
       "first_seen_gw": 1,
-      "total_net": 641,
+      "total_net": 667,
       "hits_total": 0,
       "gws_played": 12,
       "by_gw": {
@@ -3363,373 +3363,13 @@
           "provisional": false
         },
         "12": {
-          "net": 22,
-          "points": 22,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 3,
-          "chip": null,
-          "provisional": true
-        }
-      }
-    },
-    {
-      "entry_id": 5557770,
-      "player_name": "Simon Bell",
-      "entry_name": "Simo's11",
-      "in_league": true,
-      "first_seen_gw": 1,
-      "total_net": 619,
-      "hits_total": 0,
-      "gws_played": 12,
-      "by_gw": {
-        "1": {
-          "net": 56,
-          "points": 56,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 7,
-          "chip": null,
-          "provisional": false
-        },
-        "2": {
-          "net": 63,
-          "points": 63,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 13,
-          "chip": null,
-          "provisional": false
-        },
-        "3": {
-          "net": 57,
-          "points": 57,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 23,
-          "chip": null,
-          "provisional": false
-        },
-        "4": {
-          "net": 72,
-          "points": 72,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 12,
-          "chip": "wildcard",
-          "provisional": false
-        },
-        "5": {
-          "net": 49,
-          "points": 49,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 7,
-          "chip": null,
-          "provisional": false
-        },
-        "6": {
-          "net": 60,
-          "points": 60,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 24,
-          "chip": null,
-          "provisional": false
-        },
-        "7": {
-          "net": 68,
-          "points": 68,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 10,
-          "chip": null,
-          "provisional": false
-        },
-        "8": {
           "net": 48,
           "points": 48,
           "hit": 0,
           "transfers": 0,
-          "bench": 12,
-          "chip": null,
-          "provisional": false
-        },
-        "9": {
-          "net": 59,
-          "points": 59,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 4,
-          "chip": null,
-          "provisional": false
-        },
-        "10": {
-          "net": 54,
-          "points": 54,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 12,
-          "chip": null,
-          "provisional": false
-        },
-        "11": {
-          "net": 31,
-          "points": 31,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 11,
-          "chip": null,
-          "provisional": false
-        },
-        "12": {
-          "net": 2,
-          "points": 2,
-          "hit": 0,
-          "transfers": 2,
-          "bench": 0,
-          "chip": null,
-          "provisional": true
-        }
-      }
-    },
-    {
-      "entry_id": 3910497,
-      "player_name": "Jack Harbison",
-      "entry_name": "Hard4Haaland",
-      "in_league": true,
-      "first_seen_gw": 1,
-      "total_net": 618,
-      "hits_total": 0,
-      "gws_played": 12,
-      "by_gw": {
-        "1": {
-          "net": 48,
-          "points": 48,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 5,
-          "chip": null,
-          "provisional": false
-        },
-        "2": {
-          "net": 97,
-          "points": 97,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 10,
-          "chip": null,
-          "provisional": false
-        },
-        "3": {
-          "net": 47,
-          "points": 47,
-          "hit": 0,
-          "transfers": 2,
-          "bench": 4,
-          "chip": null,
-          "provisional": false
-        },
-        "4": {
-          "net": 63,
-          "points": 63,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 2,
-          "chip": null,
-          "provisional": false
-        },
-        "5": {
-          "net": 43,
-          "points": 43,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 4,
-          "chip": null,
-          "provisional": false
-        },
-        "6": {
-          "net": 73,
-          "points": 73,
-          "hit": 0,
-          "transfers": 2,
-          "bench": 2,
-          "chip": null,
-          "provisional": false
-        },
-        "7": {
-          "net": 65,
-          "points": 65,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 4,
-          "chip": null,
-          "provisional": false
-        },
-        "8": {
-          "net": 30,
-          "points": 30,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 0,
-          "chip": null,
-          "provisional": false
-        },
-        "9": {
-          "net": 42,
-          "points": 42,
-          "hit": 0,
-          "transfers": 1,
           "bench": 3,
           "chip": null,
           "provisional": false
-        },
-        "10": {
-          "net": 74,
-          "points": 74,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 2,
-          "chip": null,
-          "provisional": false
-        },
-        "11": {
-          "net": 30,
-          "points": 30,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 1,
-          "chip": null,
-          "provisional": false
-        },
-        "12": {
-          "net": 6,
-          "points": 6,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 7,
-          "chip": null,
-          "provisional": true
-        }
-      }
-    },
-    {
-      "entry_id": 678888,
-      "player_name": "Conor Finnerty",
-      "entry_name": "thefinnertakesitall",
-      "in_league": true,
-      "first_seen_gw": 1,
-      "total_net": 615,
-      "hits_total": 4,
-      "gws_played": 12,
-      "by_gw": {
-        "1": {
-          "net": 51,
-          "points": 51,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 4,
-          "chip": null,
-          "provisional": false
-        },
-        "2": {
-          "net": 98,
-          "points": 98,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 5,
-          "chip": null,
-          "provisional": false
-        },
-        "3": {
-          "net": 66,
-          "points": 66,
-          "hit": 0,
-          "transfers": 2,
-          "bench": 5,
-          "chip": "3xc",
-          "provisional": false
-        },
-        "4": {
-          "net": 67,
-          "points": 67,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 1,
-          "chip": null,
-          "provisional": false
-        },
-        "5": {
-          "net": 50,
-          "points": 50,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 0,
-          "chip": null,
-          "provisional": false
-        },
-        "6": {
-          "net": 33,
-          "points": 33,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 18,
-          "chip": "freehit",
-          "provisional": false
-        },
-        "7": {
-          "net": 65,
-          "points": 65,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 2,
-          "chip": null,
-          "provisional": false
-        },
-        "8": {
-          "net": 51,
-          "points": 51,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 0,
-          "chip": null,
-          "provisional": false
-        },
-        "9": {
-          "net": 55,
-          "points": 55,
-          "hit": 0,
-          "transfers": 3,
-          "bench": 12,
-          "chip": null,
-          "provisional": false
-        },
-        "10": {
-          "net": 43,
-          "points": 43,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 10,
-          "chip": null,
-          "provisional": false
-        },
-        "11": {
-          "net": 35,
-          "points": 35,
-          "hit": 0,
-          "transfers": 1,
-          "bench": 11,
-          "chip": null,
-          "provisional": false
-        },
-        "12": {
-          "net": 1,
-          "points": 5,
-          "hit": 4,
-          "transfers": 2,
-          "bench": 1,
-          "chip": null,
-          "provisional": true
         }
       }
     },
@@ -3739,7 +3379,7 @@
       "entry_name": "WHOOP WHOOP",
       "in_league": true,
       "first_seen_gw": 1,
-      "total_net": 613,
+      "total_net": 659,
       "hits_total": 0,
       "gws_played": 12,
       "by_gw": {
@@ -3843,133 +3483,373 @@
           "provisional": false
         },
         "12": {
-          "net": 5,
-          "points": 5,
+          "net": 51,
+          "points": 51,
           "hit": 0,
           "transfers": 0,
-          "bench": 14,
+          "bench": 11,
           "chip": null,
-          "provisional": true
+          "provisional": false
         }
       }
     },
     {
-      "entry_id": 6232820,
-      "player_name": "Oliver McConkey",
-      "entry_name": "Saka Spudz n Rice",
+      "entry_id": 5557770,
+      "player_name": "Simon Bell",
+      "entry_name": "Simo's11",
       "in_league": true,
       "first_seen_gw": 1,
-      "total_net": 607,
+      "total_net": 657,
       "hits_total": 0,
       "gws_played": 12,
       "by_gw": {
         "1": {
-          "net": 50,
-          "points": 50,
+          "net": 56,
+          "points": 56,
           "hit": 0,
           "transfers": 0,
-          "bench": 2,
+          "bench": 7,
           "chip": null,
           "provisional": false
         },
         "2": {
-          "net": 86,
-          "points": 86,
+          "net": 63,
+          "points": 63,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 13,
+          "chip": null,
+          "provisional": false
+        },
+        "3": {
+          "net": 57,
+          "points": 57,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 23,
+          "chip": null,
+          "provisional": false
+        },
+        "4": {
+          "net": 72,
+          "points": 72,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 12,
+          "chip": "wildcard",
+          "provisional": false
+        },
+        "5": {
+          "net": 49,
+          "points": 49,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 7,
+          "chip": null,
+          "provisional": false
+        },
+        "6": {
+          "net": 60,
+          "points": 60,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 24,
+          "chip": null,
+          "provisional": false
+        },
+        "7": {
+          "net": 68,
+          "points": 68,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 10,
+          "chip": null,
+          "provisional": false
+        },
+        "8": {
+          "net": 48,
+          "points": 48,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 12,
+          "chip": null,
+          "provisional": false
+        },
+        "9": {
+          "net": 59,
+          "points": 59,
           "hit": 0,
           "transfers": 0,
           "bench": 4,
           "chip": null,
           "provisional": false
         },
-        "3": {
-          "net": 56,
-          "points": 56,
+        "10": {
+          "net": 54,
+          "points": 54,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 12,
+          "chip": null,
+          "provisional": false
+        },
+        "11": {
+          "net": 31,
+          "points": 31,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 11,
+          "chip": null,
+          "provisional": false
+        },
+        "12": {
+          "net": 40,
+          "points": 40,
           "hit": 0,
           "transfers": 2,
-          "bench": 7,
+          "bench": 1,
+          "chip": null,
+          "provisional": false
+        }
+      }
+    },
+    {
+      "entry_id": 678888,
+      "player_name": "Conor Finnerty",
+      "entry_name": "thefinnertakesitall",
+      "in_league": true,
+      "first_seen_gw": 1,
+      "total_net": 652,
+      "hits_total": 4,
+      "gws_played": 12,
+      "by_gw": {
+        "1": {
+          "net": 51,
+          "points": 51,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 4,
+          "chip": null,
+          "provisional": false
+        },
+        "2": {
+          "net": 98,
+          "points": 98,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 5,
+          "chip": null,
+          "provisional": false
+        },
+        "3": {
+          "net": 66,
+          "points": 66,
+          "hit": 0,
+          "transfers": 2,
+          "bench": 5,
           "chip": "3xc",
           "provisional": false
         },
         "4": {
-          "net": 81,
-          "points": 81,
+          "net": 67,
+          "points": 67,
           "hit": 0,
-          "transfers": 0,
-          "bench": 2,
+          "transfers": 1,
+          "bench": 1,
           "chip": null,
           "provisional": false
         },
         "5": {
-          "net": 38,
-          "points": 38,
+          "net": 50,
+          "points": 50,
           "hit": 0,
-          "transfers": 0,
+          "transfers": 1,
           "bench": 0,
           "chip": null,
           "provisional": false
         },
         "6": {
-          "net": 71,
-          "points": 71,
+          "net": 33,
+          "points": 33,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 18,
+          "chip": "freehit",
+          "provisional": false
+        },
+        "7": {
+          "net": 65,
+          "points": 65,
           "hit": 0,
           "transfers": 0,
           "bench": 2,
           "chip": null,
           "provisional": false
         },
-        "7": {
-          "net": 66,
-          "points": 66,
+        "8": {
+          "net": 51,
+          "points": 51,
           "hit": 0,
           "transfers": 0,
-          "bench": 3,
+          "bench": 0,
+          "chip": null,
+          "provisional": false
+        },
+        "9": {
+          "net": 55,
+          "points": 55,
+          "hit": 0,
+          "transfers": 3,
+          "bench": 12,
+          "chip": null,
+          "provisional": false
+        },
+        "10": {
+          "net": 43,
+          "points": 43,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 10,
+          "chip": null,
+          "provisional": false
+        },
+        "11": {
+          "net": 35,
+          "points": 35,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 11,
+          "chip": null,
+          "provisional": false
+        },
+        "12": {
+          "net": 38,
+          "points": 42,
+          "hit": 4,
+          "transfers": 2,
+          "bench": 14,
+          "chip": null,
+          "provisional": false
+        }
+      }
+    },
+    {
+      "entry_id": 3910497,
+      "player_name": "Jack Harbison",
+      "entry_name": "Hard4Haaland",
+      "in_league": true,
+      "first_seen_gw": 1,
+      "total_net": 648,
+      "hits_total": 0,
+      "gws_played": 12,
+      "by_gw": {
+        "1": {
+          "net": 48,
+          "points": 48,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 5,
+          "chip": null,
+          "provisional": false
+        },
+        "2": {
+          "net": 97,
+          "points": 97,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 10,
+          "chip": null,
+          "provisional": false
+        },
+        "3": {
+          "net": 47,
+          "points": 47,
+          "hit": 0,
+          "transfers": 2,
+          "bench": 4,
+          "chip": null,
+          "provisional": false
+        },
+        "4": {
+          "net": 63,
+          "points": 63,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 2,
+          "chip": null,
+          "provisional": false
+        },
+        "5": {
+          "net": 43,
+          "points": 43,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 4,
+          "chip": null,
+          "provisional": false
+        },
+        "6": {
+          "net": 73,
+          "points": 73,
+          "hit": 0,
+          "transfers": 2,
+          "bench": 2,
+          "chip": null,
+          "provisional": false
+        },
+        "7": {
+          "net": 65,
+          "points": 65,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 4,
           "chip": null,
           "provisional": false
         },
         "8": {
-          "net": 24,
-          "points": 24,
+          "net": 30,
+          "points": 30,
           "hit": 0,
-          "transfers": 4,
+          "transfers": 1,
           "bench": 0,
-          "chip": "bboost",
+          "chip": null,
           "provisional": false
         },
         "9": {
-          "net": 57,
-          "points": 57,
+          "net": 42,
+          "points": 42,
           "hit": 0,
-          "transfers": 0,
+          "transfers": 1,
           "bench": 3,
           "chip": null,
           "provisional": false
         },
         "10": {
-          "net": 57,
-          "points": 57,
+          "net": 74,
+          "points": 74,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 2,
+          "chip": null,
+          "provisional": false
+        },
+        "11": {
+          "net": 30,
+          "points": 30,
           "hit": 0,
           "transfers": 0,
           "bench": 1,
           "chip": null,
           "provisional": false
         },
-        "11": {
-          "net": 15,
-          "points": 15,
-          "hit": 0,
-          "transfers": 2,
-          "bench": 0,
-          "chip": null,
-          "provisional": false
-        },
         "12": {
-          "net": 6,
-          "points": 6,
+          "net": 36,
+          "points": 36,
           "hit": 0,
           "transfers": 0,
-          "bench": 2,
+          "bench": 1,
           "chip": null,
-          "provisional": true
+          "provisional": false
         }
       }
     },
@@ -3979,7 +3859,7 @@
       "entry_name": "Look me in Ndiaye",
       "in_league": true,
       "first_seen_gw": 1,
-      "total_net": 597,
+      "total_net": 642,
       "hits_total": 0,
       "gws_played": 12,
       "by_gw": {
@@ -4083,99 +3963,63 @@
           "provisional": false
         },
         "12": {
-          "net": 6,
-          "points": 6,
+          "net": 51,
+          "points": 51,
           "hit": 0,
           "transfers": 1,
-          "bench": 2,
+          "bench": 4,
           "chip": null,
-          "provisional": true
+          "provisional": false
         }
       }
     },
     {
-      "entry_id": 6872283,
-      "player_name": "andrew mcclean",
-      "entry_name": "McClean Sheet",
+      "entry_id": 6232820,
+      "player_name": "Oliver McConkey",
+      "entry_name": "Saka Spudz n Rice",
       "in_league": true,
       "first_seen_gw": 1,
-      "total_net": 596,
-      "hits_total": 12,
+      "total_net": 631,
+      "hits_total": 0,
       "gws_played": 12,
       "by_gw": {
         "1": {
-          "net": 57,
-          "points": 57,
+          "net": 50,
+          "points": 50,
           "hit": 0,
           "transfers": 0,
-          "bench": 6,
+          "bench": 2,
           "chip": null,
           "provisional": false
         },
         "2": {
-          "net": 68,
-          "points": 68,
+          "net": 86,
+          "points": 86,
           "hit": 0,
           "transfers": 0,
-          "bench": 0,
+          "bench": 4,
           "chip": null,
           "provisional": false
         },
         "3": {
-          "net": 41,
-          "points": 41,
+          "net": 56,
+          "points": 56,
           "hit": 0,
           "transfers": 2,
-          "bench": 6,
-          "chip": null,
+          "bench": 7,
+          "chip": "3xc",
           "provisional": false
         },
         "4": {
-          "net": 70,
-          "points": 70,
+          "net": 81,
+          "points": 81,
           "hit": 0,
-          "transfers": 1,
+          "transfers": 0,
           "bench": 2,
           "chip": null,
           "provisional": false
         },
         "5": {
-          "net": 55,
-          "points": 59,
-          "hit": 4,
-          "transfers": 2,
-          "bench": 6,
-          "chip": null,
-          "provisional": false
-        },
-        "6": {
-          "net": 39,
-          "points": 43,
-          "hit": 4,
-          "transfers": 2,
-          "bench": 11,
-          "chip": null,
-          "provisional": false
-        },
-        "7": {
-          "net": 68,
-          "points": 72,
-          "hit": 4,
-          "transfers": 2,
-          "bench": 6,
-          "chip": null,
-          "provisional": false
-        },
-        "8": {
-          "net": 59,
-          "points": 59,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 2,
-          "chip": "freehit",
-          "provisional": false
-        },
-        "9": {
           "net": 38,
           "points": 38,
           "hit": 0,
@@ -4184,32 +4028,68 @@
           "chip": null,
           "provisional": false
         },
+        "6": {
+          "net": 71,
+          "points": 71,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 2,
+          "chip": null,
+          "provisional": false
+        },
+        "7": {
+          "net": 66,
+          "points": 66,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 3,
+          "chip": null,
+          "provisional": false
+        },
+        "8": {
+          "net": 24,
+          "points": 24,
+          "hit": 0,
+          "transfers": 4,
+          "bench": 0,
+          "chip": "bboost",
+          "provisional": false
+        },
+        "9": {
+          "net": 57,
+          "points": 57,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 3,
+          "chip": null,
+          "provisional": false
+        },
         "10": {
-          "net": 37,
-          "points": 37,
+          "net": 57,
+          "points": 57,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 1,
+          "chip": null,
+          "provisional": false
+        },
+        "11": {
+          "net": 15,
+          "points": 15,
+          "hit": 0,
+          "transfers": 2,
+          "bench": 0,
+          "chip": null,
+          "provisional": false
+        },
+        "12": {
+          "net": 30,
+          "points": 30,
           "hit": 0,
           "transfers": 0,
           "bench": 0,
           "chip": null,
           "provisional": false
-        },
-        "11": {
-          "net": 46,
-          "points": 46,
-          "hit": 0,
-          "transfers": 3,
-          "bench": 3,
-          "chip": null,
-          "provisional": false
-        },
-        "12": {
-          "net": 18,
-          "points": 18,
-          "hit": 0,
-          "transfers": 0,
-          "bench": 4,
-          "chip": null,
-          "provisional": true
         }
       }
     },
@@ -4219,7 +4099,7 @@
       "entry_name": "YourWirtzNightmare",
       "in_league": true,
       "first_seen_gw": 1,
-      "total_net": 588,
+      "total_net": 630,
       "hits_total": 0,
       "gws_played": 12,
       "by_gw": {
@@ -4323,13 +4203,133 @@
           "provisional": false
         },
         "12": {
-          "net": 4,
-          "points": 4,
+          "net": 46,
+          "points": 46,
           "hit": 0,
           "transfers": 0,
           "bench": 4,
           "chip": null,
-          "provisional": true
+          "provisional": false
+        }
+      }
+    },
+    {
+      "entry_id": 6872283,
+      "player_name": "andrew mcclean",
+      "entry_name": "McClean Sheet",
+      "in_league": true,
+      "first_seen_gw": 1,
+      "total_net": 616,
+      "hits_total": 12,
+      "gws_played": 12,
+      "by_gw": {
+        "1": {
+          "net": 57,
+          "points": 57,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 6,
+          "chip": null,
+          "provisional": false
+        },
+        "2": {
+          "net": 68,
+          "points": 68,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": false
+        },
+        "3": {
+          "net": 41,
+          "points": 41,
+          "hit": 0,
+          "transfers": 2,
+          "bench": 6,
+          "chip": null,
+          "provisional": false
+        },
+        "4": {
+          "net": 70,
+          "points": 70,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 2,
+          "chip": null,
+          "provisional": false
+        },
+        "5": {
+          "net": 55,
+          "points": 59,
+          "hit": 4,
+          "transfers": 2,
+          "bench": 6,
+          "chip": null,
+          "provisional": false
+        },
+        "6": {
+          "net": 39,
+          "points": 43,
+          "hit": 4,
+          "transfers": 2,
+          "bench": 11,
+          "chip": null,
+          "provisional": false
+        },
+        "7": {
+          "net": 68,
+          "points": 72,
+          "hit": 4,
+          "transfers": 2,
+          "bench": 6,
+          "chip": null,
+          "provisional": false
+        },
+        "8": {
+          "net": 59,
+          "points": 59,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 2,
+          "chip": "freehit",
+          "provisional": false
+        },
+        "9": {
+          "net": 38,
+          "points": 38,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": false
+        },
+        "10": {
+          "net": 37,
+          "points": 37,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": false
+        },
+        "11": {
+          "net": 46,
+          "points": 46,
+          "hit": 0,
+          "transfers": 3,
+          "bench": 3,
+          "chip": null,
+          "provisional": false
+        },
+        "12": {
+          "net": 38,
+          "points": 38,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 4,
+          "chip": null,
+          "provisional": false
         }
       }
     },
@@ -4339,7 +4339,7 @@
       "entry_name": "uh ah get out",
       "in_league": true,
       "first_seen_gw": 1,
-      "total_net": 522,
+      "total_net": 562,
       "hits_total": 28,
       "gws_played": 12,
       "by_gw": {
@@ -4443,18 +4443,27 @@
           "provisional": false
         },
         "12": {
-          "net": -3,
-          "points": 13,
+          "net": 37,
+          "points": 53,
           "hit": 16,
           "transfers": 5,
           "bench": 0,
           "chip": null,
-          "provisional": true
+          "provisional": false
         }
       }
     }
   ],
   "prize_table": [
+    {
+      "entry_id": 3839020,
+      "player_name": "Jack Traynor",
+      "entry_name": "Crystal Parish",
+      "prizes_won": 2,
+      "money_won": 75.0,
+      "net_position": 25.0,
+      "in_league": true
+    },
     {
       "entry_id": 6678491,
       "player_name": "James Adamson",
@@ -4483,9 +4492,9 @@
       "in_league": true
     },
     {
-      "entry_id": 3839020,
-      "player_name": "Jack Traynor",
-      "entry_name": "Crystal Parish",
+      "entry_id": 855990,
+      "player_name": "Paul Adamson",
+      "entry_name": "Paulzo Delfouneso",
       "prizes_won": 1,
       "money_won": 25.0,
       "net_position": -25.0,
@@ -4558,15 +4567,6 @@
       "entry_id": 6232820,
       "player_name": "Oliver McConkey",
       "entry_name": "Saka Spudz n Rice",
-      "prizes_won": 0,
-      "money_won": 0.0,
-      "net_position": -50.0,
-      "in_league": true
-    },
-    {
-      "entry_id": 855990,
-      "player_name": "Paul Adamson",
-      "entry_name": "Paulzo Delfouneso",
       "prizes_won": 0,
       "money_won": 0.0,
       "net_position": -50.0,
