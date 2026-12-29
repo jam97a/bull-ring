@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-29T14:02:46.992008+00:00",
+  "last_updated": "2026-12-29T22:53:37.976367+00:00",
   "league": {
     "id": 1472020,
     "name": "Bull Ring 26/27",
     "season": "2026/27"
   },
-  "current_gw": 17,
+  "current_gw": 18,
   "players": 20,
   "roster_locked_at": "2026-08-21T17:30:00Z",
   "prizes": {
@@ -185,7 +185,7 @@
       "name": "Gameweek 17",
       "deadline_time": "2026-12-26T11:00:00Z",
       "finished": true,
-      "is_current": true,
+      "is_current": false,
       "period": 4,
       "average_net": 62.9,
       "played_count": 20
@@ -195,10 +195,10 @@
       "name": "Gameweek 18",
       "deadline_time": "2026-12-29T18:00:00Z",
       "finished": false,
-      "is_current": false,
+      "is_current": true,
       "period": 4,
-      "average_net": null,
-      "played_count": 0
+      "average_net": 0.0,
+      "played_count": 20
     },
     {
       "id": 19,
@@ -992,7 +992,7 @@
           "player_name": "andrew mcclean",
           "entry_name": "McClean Sheet",
           "net": 346,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1000,7 +1000,7 @@
           "player_name": "Jack Farrell",
           "entry_name": "Ballon D'orgu",
           "net": 345,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1008,7 +1008,7 @@
           "player_name": "Paul Adamson",
           "entry_name": "Paulzo Delfouneso",
           "net": 326,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1016,7 +1016,7 @@
           "player_name": "Jack Polion",
           "entry_name": "Yoro Wizard Harry",
           "net": 320,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1024,7 +1024,7 @@
           "player_name": "James Adamson",
           "entry_name": "aint too xabi",
           "net": 317,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1032,7 +1032,7 @@
           "player_name": "Jack Harbison",
           "entry_name": "Hard4Haaland",
           "net": 314,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1040,7 +1040,7 @@
           "player_name": "Liam Daly",
           "entry_name": "LifeGivesYouLammens",
           "net": 311,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1048,7 +1048,7 @@
           "player_name": "Kevin Byrne",
           "entry_name": "Life gives u Lammens",
           "net": 310,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1056,7 +1056,7 @@
           "player_name": "kevin mangan",
           "entry_name": "Mangos Giants",
           "net": 310,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1064,7 +1064,7 @@
           "player_name": "Conor Fahy",
           "entry_name": "WHOOP WHOOP",
           "net": 294,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1072,7 +1072,7 @@
           "player_name": "jack hosford",
           "entry_name": "Gabriel Magalhõss",
           "net": 293,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1080,7 +1080,7 @@
           "player_name": "Jack Traynor",
           "entry_name": "Crystal Parish",
           "net": 289,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1088,7 +1088,7 @@
           "player_name": "Stephen Traynor",
           "entry_name": "uh ah get out",
           "net": 289,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1096,7 +1096,7 @@
           "player_name": "Emmet Ring",
           "entry_name": "Ringo's Dingos",
           "net": 288,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1104,7 +1104,7 @@
           "player_name": "Conor Finnerty",
           "entry_name": "thefinnertakesitall",
           "net": 285,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1112,7 +1112,7 @@
           "player_name": "Ted Regan",
           "entry_name": "What's on the Mainoo",
           "net": 271,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1120,7 +1120,7 @@
           "player_name": "Cathal Ryan",
           "entry_name": "Look me in Ndiaye",
           "net": 265,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1128,7 +1128,7 @@
           "player_name": "Oliver McConkey",
           "entry_name": "Saka Spudz n Rice",
           "net": 249,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1136,7 +1136,7 @@
           "player_name": "Simon Bell",
           "entry_name": "Simo's11",
           "net": 226,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         },
         {
@@ -1144,7 +1144,7 @@
           "player_name": "Sean Lynch",
           "entry_name": "YourWirtzNightmare",
           "net": 225,
-          "gws_played": 5,
+          "gws_played": 6,
           "in_league": true
         }
       ],
@@ -2073,7 +2073,7 @@
       "first_seen_gw": 1,
       "total_net": 1073,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 63,
@@ -2227,6 +2227,15 @@
           "bench": 25,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -2238,7 +2247,7 @@
       "first_seen_gw": 1,
       "total_net": 1038,
       "hits_total": 16,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 47,
@@ -2392,6 +2401,15 @@
           "bench": 2,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -2403,7 +2421,7 @@
       "first_seen_gw": 1,
       "total_net": 1034,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 55,
@@ -2557,6 +2575,15 @@
           "bench": 6,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 3,
+          "bench": 0,
+          "chip": "bboost",
+          "provisional": true
         }
       }
     },
@@ -2568,7 +2595,7 @@
       "first_seen_gw": 1,
       "total_net": 1032,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 40,
@@ -2722,6 +2749,15 @@
           "bench": 15,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -2733,7 +2769,7 @@
       "first_seen_gw": 1,
       "total_net": 1030,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 51,
@@ -2887,6 +2923,15 @@
           "bench": 14,
           "chip": "3xc",
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": "wildcard",
+          "provisional": true
         }
       }
     },
@@ -2898,7 +2943,7 @@
       "first_seen_gw": 1,
       "total_net": 1030,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 55,
@@ -3052,6 +3097,15 @@
           "bench": 18,
           "chip": "wildcard",
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -3063,7 +3117,7 @@
       "first_seen_gw": 1,
       "total_net": 1020,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 48,
@@ -3217,6 +3271,15 @@
           "bench": 0,
           "chip": "bboost",
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -3228,7 +3291,7 @@
       "first_seen_gw": 1,
       "total_net": 1019,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 48,
@@ -3382,6 +3445,15 @@
           "bench": 12,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 4,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -3393,7 +3465,7 @@
       "first_seen_gw": 1,
       "total_net": 1012,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 60,
@@ -3547,6 +3619,15 @@
           "bench": 11,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -3558,7 +3639,7 @@
       "first_seen_gw": 1,
       "total_net": 986,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 65,
@@ -3712,6 +3793,15 @@
           "bench": 7,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -3723,7 +3813,7 @@
       "first_seen_gw": 1,
       "total_net": 962,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 48,
@@ -3877,6 +3967,15 @@
           "bench": 10,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 2,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -3888,7 +3987,7 @@
       "first_seen_gw": 1,
       "total_net": 962,
       "hits_total": 12,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 57,
@@ -4042,6 +4141,15 @@
           "bench": 13,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 1,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -4053,7 +4161,7 @@
       "first_seen_gw": 1,
       "total_net": 953,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 62,
@@ -4207,6 +4315,15 @@
           "bench": 12,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -4218,7 +4335,7 @@
       "first_seen_gw": 1,
       "total_net": 938,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 75,
@@ -4372,6 +4489,15 @@
           "bench": 6,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -4383,7 +4509,7 @@
       "first_seen_gw": 1,
       "total_net": 937,
       "hits_total": 4,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 51,
@@ -4537,6 +4663,15 @@
           "bench": 7,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 2,
+          "bench": 0,
+          "chip": "bboost",
+          "provisional": true
         }
       }
     },
@@ -4548,7 +4683,7 @@
       "first_seen_gw": 1,
       "total_net": 907,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 61,
@@ -4702,6 +4837,15 @@
           "bench": 0,
           "chip": "bboost",
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 2,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -4713,7 +4857,7 @@
       "first_seen_gw": 1,
       "total_net": 883,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 56,
@@ -4867,6 +5011,15 @@
           "bench": 4,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -4878,7 +5031,7 @@
       "first_seen_gw": 1,
       "total_net": 880,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 50,
@@ -5032,6 +5185,15 @@
           "bench": 11,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -5043,7 +5205,7 @@
       "first_seen_gw": 1,
       "total_net": 855,
       "hits_total": 0,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 42,
@@ -5197,6 +5359,15 @@
           "bench": 1,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     },
@@ -5208,7 +5379,7 @@
       "first_seen_gw": 1,
       "total_net": 851,
       "hits_total": 28,
-      "gws_played": 17,
+      "gws_played": 18,
       "by_gw": {
         "1": {
           "net": 50,
@@ -5362,6 +5533,15 @@
           "bench": 0,
           "chip": null,
           "provisional": false
+        },
+        "18": {
+          "net": 0,
+          "points": 0,
+          "hit": 0,
+          "transfers": 0,
+          "bench": 0,
+          "chip": null,
+          "provisional": true
         }
       }
     }
