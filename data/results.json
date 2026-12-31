@@ -50,6 +50,23 @@
         "resolved_by": "net_points"
       },
       "recorded_at": "2026-11-30T17:30:32.446860+00:00"
+    },
+    "4": {
+      "first": {
+        "entry_ids": [
+          688197
+        ],
+        "amount_each": 50.0,
+        "resolved_by": "net_points"
+      },
+      "second": {
+        "entry_ids": [
+          855990
+        ],
+        "amount_each": 25.0,
+        "resolved_by": "net_points"
+      },
+      "recorded_at": "2026-12-31T13:32:58.179691+00:00"
     }
   }
 }
